@@ -1,0 +1,15 @@
+server:
+  port: 50051
+
+lima: 
+  template_dir: "./lima"
+  available_pools: 
+    - name: lima-standard-pool
+      min: 1
+      max: 5
+
+ansible:
+  ssh_config: ./ssh.config
+  playbook_file: ./worker.yaml
+  join_token_file: ./join_token.txt
+
